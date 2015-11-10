@@ -1,6 +1,5 @@
 # Installation
+`<div class="">
 
-<div class="main">
-
-</div>
+</div>`
 
